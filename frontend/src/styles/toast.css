@@ -1,0 +1,6 @@
+/* Toast message and mobile drawer.
+   Ported 1:1 from Portfolio_prototype.html. */
+/* ================= Toast ================= */
+.toast { visibility: hidden; position: fixed; bottom: 24px; left: 50%; transform: translate(-50%, 140%); z-index: 95; display: flex; align-items: center; gap: 10px; background: var(--text); color: var(--bg); padding: 12px 18px; border-radius: var(--r-pill); font-weight: 600; font-size: 14.5px; transition: transform .35s var(--ease); }
+.toast.show { visibility: visible; transform: translate(-50%, 0); }
+.drawer { display: none; }

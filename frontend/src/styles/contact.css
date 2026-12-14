@@ -1,0 +1,24 @@
+/* Contact card and form.
+   Ported 1:1 from Portfolio_prototype.html. */
+/* ================= Contact ================= */
+.contact { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 56px; }
+.contact h2 { font-size: clamp(36px, 4.6vw, 56px); }
+.contact-lede { color: var(--muted); margin: 18px 0 28px; max-width: 26em; }
+.reach { display: grid; gap: 10px; }
+.reach a, .reach button { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: var(--r-md); border: 1px solid var(--line); text-decoration: none; background: transparent; color: var(--text); font: 500 15.5px var(--font-body); cursor: pointer; text-align: left; }
+.reach a:hover, .reach button:hover { border-color: var(--iris); }
+.reach .end { margin-left: auto; color: var(--muted); font-size: 13.5px; display: inline-flex; align-items: center; gap: 6px; }
+form.cf { display: grid; gap: 16px; }
+.field { display: grid; gap: 7px; }
+.field label, .field legend { font-weight: 600; font-size: 14.5px; }
+.field input, .field textarea { width: 100%; padding: 13px 15px; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--bg); color: var(--text); font: 15.5px var(--font-body); resize: vertical; }
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--iris); box-shadow: 0 0 0 3px var(--iris-soft); }
+.field .err { color: var(--no); font-size: 13.5px; display: none; }
+.field.invalid input, .field.invalid textarea { border-color: var(--no); }
+.field.invalid .err { display: block; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.intent { display: flex; gap: 8px; flex-wrap: wrap; position: relative; }
+.intent input { position: absolute; left: 0; top: 0; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.intent label { padding: 9px 15px; border-radius: var(--r-pill); border: 1px solid var(--line); font-weight: 500; font-size: 14.5px; cursor: pointer; }
+.intent input:checked + label { background: var(--iris-soft); border-color: var(--iris); color: var(--iris); }
+.intent input:focus-visible + label { outline: 2px solid var(--iris); outline-offset: 2px; }

@@ -1,0 +1,22 @@
+/* Experience timeline.
+   Ported 1:1 from Portfolio_prototype.html. */
+/* ================= Experience ================= */
+.exp { display: grid; grid-template-columns: 300px 1fr; gap: 56px; }
+.exp-aside { position: sticky; top: 110px; align-self: start; }
+.exp-aside p { color: var(--muted); margin-top: 16px; }
+.timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 10px; bottom: 10px; width: 2px; background: var(--line); }
+.timeline::after { content: ""; position: absolute; left: 7px; top: 10px; width: 2px; height: calc((100% - 20px) * var(--tp, 0)); background: linear-gradient(var(--iris), var(--saffron)); }
+.timeline li { position: relative; padding: 0 0 40px 40px; }
+.timeline li::before { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 2px solid var(--line); z-index: 1; transition: border-color .4s, background .4s; }
+.timeline li.lit::before { border-color: var(--iris); }
+.timeline li.now::before { border-color: var(--iris); background: var(--iris); box-shadow: 0 0 0 5px var(--iris-soft); }
+.timeline li.edu.lit::before { border-color: var(--saffron); }
+.timeline .when { font-size: 14px; color: var(--muted); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.timeline .when em { font-style: normal; font-size: 12px; padding: 2px 8px; border-radius: var(--r-pill); background: var(--saffron-soft); color: var(--saffron); }
+.timeline h3 { font-size: 24px; margin: 4px 0 2px; }
+.timeline .org { color: var(--iris); font-weight: 600; font-size: 15.5px; }
+.timeline .place { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 14.5px; margin-top: 2px; }
+.timeline .place svg.lucide { width: 14px; height: 14px; }
+.timeline p { color: var(--muted); margin-top: 10px; max-width: 40em; font-size: 15.5px; }
+.timeline .edu .org { color: var(--saffron); }

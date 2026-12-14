@@ -1,0 +1,15 @@
+/* Sticky header, links, reading progress bar.
+   Ported 1:1 from Portfolio_prototype.html. */
+/* ================= Nav ================= */
+.nav { position: sticky; top: 0; z-index: 40; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--bg) 78%, transparent); border-bottom: 1px solid transparent; transition: border-color .3s; }
+.nav.scrolled { border-bottom-color: var(--line); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+.brand { white-space: nowrap; display: flex; align-items: center; gap: 10px; text-decoration: none; font: 700 18px var(--font-display); }
+.mono { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; background: var(--iris); color: var(--iris-ink); font: 800 15px var(--font-display); letter-spacing: -.03em; }
+.nav-links { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+.nav-links a { display: block; padding: 8px 14px; border-radius: var(--r-pill); text-decoration: none; color: var(--muted); font-weight: 500; font-size: 15px; transition: color .2s, background .2s; }
+.nav-links a:hover { color: var(--text); }
+.nav-links a.active { color: var(--text); background: var(--surface-2); }
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+.menu-btn { display: none; }
+.progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: linear-gradient(90deg, var(--iris), var(--saffron)); transform-origin: 0 50%; transform: scaleX(var(--sp, 0)); }

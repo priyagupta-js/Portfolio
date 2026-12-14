@@ -1,0 +1,21 @@
+/* Design tokens: fonts, radii, light/dark colours.
+   Ported 1:1 from Portfolio_prototype.html. */
+/* ================= Tokens ================= */
+:root {
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --font-body: "Figtree Variable", system-ui, sans-serif;
+  --r-lg: 28px; --r-md: 16px; --r-sm: 10px; --r-pill: 999px;
+  --max: 1180px; --ease: cubic-bezier(.2,.7,.2,1);
+}
+[data-theme="dark"] {
+  --bg: #0D1322; --surface: #151D31; --surface-2: #1B2540; --line: #26314F;
+  --text: #EEF1FA; --muted: #A3ADC8; --iris: #8C9BFF; --iris-ink: #0D1322;
+  --iris-soft: rgba(140,155,255,.14); --saffron: #F4B740; --saffron-soft: rgba(244,183,64,.14);
+  --ok: #5BD6A2; --no: #FF8A8A; --shadow: 0 30px 60px -30px rgba(0,0,0,.6); --glow: rgba(140,155,255,.16);
+}
+[data-theme="light"] {
+  --bg: #F5F6FA; --surface: #FFFFFF; --surface-2: #EEF0F7; --line: #DDE1EC;
+  --text: #141B2D; --muted: #4A5470; --iris: #4C5BD4; --iris-ink: #FFFFFF;
+  --iris-soft: rgba(76,91,212,.10); --saffron: #A86C06; --saffron-soft: rgba(244,183,64,.18);
+  --ok: #138A5C; --no: #C43D3D; --shadow: 0 30px 60px -34px rgba(20,27,45,.35); --glow: rgba(76,91,212,.10);
+}

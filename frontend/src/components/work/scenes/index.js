@@ -1,0 +1,12 @@
+// Map project id (data/projects.js) → animated scene component.
+import OrgMindScene from "./OrgMindScene";
+import OrbitScene from "./OrbitScene";
+import OceanScene from "./OceanScene";
+import AgentFlowScene from "./AgentFlowScene";
+
+export const SCENES = {
+  orgmind: OrgMindScene,
+  orbit: OrbitScene,
+  ocean: OceanScene,
+  agentflow: AgentFlowScene,
+};

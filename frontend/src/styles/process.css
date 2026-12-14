@@ -1,0 +1,16 @@
+/* From problem to production: scroll-driven pipeline.
+   Ported 1:1 from Portfolio_prototype.html. */
+/* ---------- Pipeline: problem to production (scroll-driven) ---------- */
+.pipe { position: relative; }
+.pipe-track { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.pipe-line { position: absolute; left: 22px; right: 22px; top: 21px; height: 2px; background: var(--line); }
+.pipe-line i { position: absolute; inset: 0; background: linear-gradient(90deg, var(--iris), var(--saffron)); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); }
+.stage-step { position: relative; }
+.stage-step .dot { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--bg); border: 2px solid var(--line); color: var(--muted); transition: border-color .4s, color .4s, background .4s, transform .4s var(--ease); position: relative; z-index: 1; }
+.stage-step.on .dot { border-color: var(--iris); color: var(--iris-ink); background: var(--iris); transform: scale(1.06); }
+.stage-step:last-child.on .dot { background: var(--saffron); border-color: var(--saffron); }
+.stage-step h3 { font-size: 20px; margin: 18px 0 6px; transition: color .4s; color: var(--muted); }
+.stage-step.on h3 { color: var(--text); }
+.stage-step p { color: var(--muted); font-size: 15px; }
+.stage-step small { display: block; margin-top: 10px; font-size: 13px; color: var(--iris); font-weight: 600; opacity: 0; transform: translateY(6px); transition: opacity .4s, transform .4s var(--ease); }
+.stage-step.on small { opacity: 1; transform: none; }

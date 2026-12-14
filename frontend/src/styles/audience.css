@@ -1,0 +1,12 @@
+/* "I'm hiring / I have a project" switch.
+   Ported 1:1 from Portfolio_prototype.html. */
+/* ================= Audience switch ================= */
+.audience { margin-top: 48px; }
+.audience-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 28px; display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; }
+.seg { display: inline-flex; padding: 4px; background: var(--surface-2); border-radius: var(--r-pill); }
+.seg button { border: 0; background: transparent; color: var(--muted); font: 600 14.5px var(--font-body); padding: 10px 18px; border-radius: var(--r-pill); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: background .25s, color .25s; white-space: nowrap; }
+.seg button[aria-selected="true"] { background: var(--bg); color: var(--text); box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+.aud-text h3 { font-size: 22px; margin-bottom: 4px; }
+.aud-text p { color: var(--muted); font-size: 15.5px; }
+.aud-cta { display: flex; gap: 10px; }
+[data-panel] { animation: msgIn .3s var(--ease); }

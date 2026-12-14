@@ -1,1 +1,54 @@
-@import "tailwindcss";
+/*
+  Global stylesheet.
+
+  Tailwind: only the theme variables and utility classes are loaded, NOT
+  Tailwind's "preflight" reset. The prototype was designed on top of normal
+  browser defaults, so skipping preflight keeps every heading weight, margin
+  and link style identical to Portfolio_prototype.html. Tailwind utilities are
+  still available for new work (e.g. `bg-surface text-muted p-4`).
+
+  Section styles live in ../styles/, one file per section, loaded in the same
+  order as the prototype's <style> block (responsive.css last, on purpose).
+*/
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* The prototype uses class names that are also Tailwind utilities. "grow"
+   (the "Learning" badge) would get flex-grow:1 and move, so Tailwind is told
+   not to generate it. Add any future clash here. */
+@source not inline("grow");
+
+@import "../styles/tokens.css";
+@import "../styles/base.css";
+@import "../styles/nav.css";
+@import "../styles/hero.css";
+@import "../styles/chat.css";
+@import "../styles/audience.css";
+@import "../styles/sections.css";
+@import "../styles/process.css";
+@import "../styles/work.css";
+@import "../styles/experience.css";
+@import "../styles/services.css";
+@import "../styles/skills.css";
+@import "../styles/about.css";
+@import "../styles/contact.css";
+@import "../styles/footer.css";
+@import "../styles/toast.css";
+@import "../styles/responsive.css";
+
+/* Expose the prototype colours to Tailwind, e.g. `text-iris`, `bg-surface-2`.
+   They follow the light/dark theme automatically. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-iris: var(--iris);
+  --color-iris-ink: var(--iris-ink);
+  --color-saffron: var(--saffron);
+  --color-ok: var(--ok);
+  --color-no: var(--no);
+}

@@ -1,0 +1,6 @@
+/* Footer.
+   Ported 1:1 from Portfolio_prototype.html. */
+/* ================= Footer ================= */
+footer { padding: 72px 0 40px; color: var(--muted); font-size: 14.5px; }
+.foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-top: 28px; border-top: 1px solid var(--line); }
+.socials { display: flex; gap: 8px; }
