@@ -1,18 +1,18 @@
 "use client";
 // "What brings you here" card: two tabs that swap the heading, text and buttons.
 import { useState } from "react";
-import { AUDIENCES } from "@/data/hero";
+import { AUDIENCES, AUDIENCE_SWITCH } from "@/data/hero";
 import Icon from "@/components/ui/Icon";
 import { CtaButton } from "@/components/ui/Buttons";
 
 export default function AudienceSwitch() {
-  const [active, setActive] = useState("hire");
+  const [active, setActive] = useState(AUDIENCE_SWITCH.default);
   const aud = AUDIENCES[active];
 
   return (
     <div className="wrap audience">
       <div className="audience-card">
-        <div className="seg" role="tablist" aria-label="What brings you here">
+        <div className="seg" role="tablist" aria-label={AUDIENCE_SWITCH.ariaLabel}>
           {Object.entries(AUDIENCES).map(([key, a]) => (
             <button key={key} role="tab" aria-selected={active === key} onClick={() => setActive(key)}>
               <Icon name={a.tabIcon} />{a.tab}

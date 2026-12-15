@@ -21,7 +21,7 @@
 .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
 
 /* Hero right column: chat docked or "shipped" card */
-.hero-right { position: relative; min-height: 420px; display: flex; justify-content: flex-end; }
+.hero-right { position: relative; min-height: 540px; display: flex; justify-content: flex-end; }
 .shipped { display: none; width: 100%; max-width: 400px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 24px; box-shadow: var(--shadow); align-self: center; animation: pop .35s var(--ease); }
 .hero-right[data-chat="away"] .shipped { display: block; }
 .shipped h3 { font-size: 20px; margin-bottom: 4px; }

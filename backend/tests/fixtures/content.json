@@ -1,0 +1,58 @@
+{
+  "_readme": "Small test copy of frontend/src/data/content.json (same shape).",
+  "site": {
+    "name": "Test Person",
+    "title": "Test Person - Full-Stack AI Engineer",
+    "description": "Builds web apps and AI agents.",
+    "email": "test@example.com",
+    "github": "https://github.com/test",
+    "linkedin": "https://www.linkedin.com/in/test/",
+    "resumeFile": "/assets/resume/r.pdf",
+    "skipLink": "Skip to content"
+  },
+  "nav": { "links": [{ "href": "#work", "label": "Work" }, { "href": "#about", "label": "About" }], "menuLabel": "Menu" },
+  "hero": {
+    "status": "Open to AI roles",
+    "lede": "Full-stack developer in Pune.",
+    "meta": [{ "icon": "MapPin", "text": "Pune, India" }],
+    "ctas": [{ "label": "See what I've shipped", "href": "#work" }],
+    "shipped": { "items": [{ "name": "Alpha", "status": "Live" }] }
+  },
+  "chat": {
+    "title": "Ask about my work",
+    "placeholder": "Ask about projects",
+    "qa": [{ "q": "What's your stack?", "a": "Next.js and FastAPI.", "sources": [["Tools", "#skills"]] }]
+  },
+  "work": {
+    "heading": "Shipped work",
+    "stackLabel": "Built with",
+    "projects": [
+      {
+        "id": "alpha",
+        "name": "Alpha",
+        "tags": [{ "text": "AI system", "tone": "ai" }],
+        "story": [
+          { "kind": "p", "label": "Problem", "text": "Docs were hard to search." },
+          { "kind": "b", "label": "Built", "text": "[What the first version does.]" },
+          { "kind": "s", "label": "Shipped", "text": "Live at alpha.example. [Add a result.]" }
+        ],
+        "stack": [["fastapi", "FastAPI"], ["neo4j", "Neo4j"]],
+        "links": [{ "href": "https://github.com/test/alpha", "label": "Code" }, { "kind": "soon", "label": "Read case study" }]
+      }
+    ]
+  },
+  "experience": {
+    "intro": "Four years of building.",
+    "items": [
+      { "when": "2026 - Present", "title": "Software Engineer", "org": "[Company name]", "text": "[Two lines on what you build here.]" },
+      { "type": "edu", "when": "2024 - 2026", "title": "MCA", "org": "VIT", "place": "Chennai" }
+    ]
+  },
+  "skills": { "groups": [{ "title": "AI", "items": [{ "name": "LLM APIs" }, { "name": "AI agents", "badge": "Learning" }] }] },
+  "services": { "intro": "Freelance projects.", "items": [{ "title": "Web apps", "text": "Portals and tools.", "points": ["Next.js"] }], "cta": "Fixed quotes." },
+  "process": { "intro": "Same path every time.", "steps": [{ "title": "Understand", "text": "Find the real problem." }] },
+  "about": { "heading": "About", "paragraphs": ["I started in **2022**."], "facts": [{ "icon": "MapPin", "text": "Pune, India" }, { "icon": "Languages", "text": "English, Hindi" }, { "text": "Unlabelled fact" }], "photoAlt": "Photo" },
+  "contact": { "heading": "Contact", "form": { "nameLabel": "Name" } },
+  "footer": { "copyright": "(c) Test" },
+  "blog": { "heading": "Writing", "posts": [{ "title": "Post title" }] }
+}

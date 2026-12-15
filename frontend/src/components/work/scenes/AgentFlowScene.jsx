@@ -1,5 +1,8 @@
 // AgentFlow AI concept: a small agent workflow graph with dashed "flowing"
 // edges and a packet travelling down one path (SVG animation, no JS).
+// Box text comes from content.json (work.demos.agentflow.nodes, same order as LAYOUT).
+import { AGENTFLOW_DEMO as DEMO } from "@/data/projects";
+
 const EDGES = [
   "M240 54 V96",
   "M240 140 C240 165 120 160 120 190",
@@ -10,18 +13,19 @@ const EDGES = [
 const PACKET_PATH = "M240 54 V96 L240 140 C240 165 120 160 120 190 L120 234 C120 260 240 252 240 272";
 
 // kind: "" normal, "k" key step (iris border), "h" human step (dashed saffron)
-const NODES = [
-  { kind: "", x: 170, y: 10, w: 140, cx: 240, title: "Trigger", sub: "New request" },
-  { kind: "k", x: 160, y: 96, w: 160, cx: 240, title: "Agent", sub: "Plans the steps" },
-  { kind: "", x: 50, y: 190, w: 140, cx: 120, title: "Tool", sub: "Search data" },
-  { kind: "", x: 290, y: 190, w: 140, cx: 360, title: "Tool", sub: "Draft reply" },
-  { kind: "h", x: 165, y: 272, w: 150, cx: 240, title: "Human review", sub: "Approve and send" },
+const LAYOUT = [
+  { kind: "", x: 170, y: 10, w: 140, cx: 240 },
+  { kind: "k", x: 160, y: 96, w: 160, cx: 240 },
+  { kind: "", x: 50, y: 190, w: 140, cx: 120 },
+  { kind: "", x: 290, y: 190, w: 140, cx: 360 },
+  { kind: "h", x: 165, y: 272, w: 150, cx: 240 },
 ];
+const NODES = LAYOUT.map((box, i) => ({ ...box, ...DEMO.nodes[i] }));
 
 export default function AgentFlowScene({ on }) {
   return (
     <div className={`scene${on ? " on" : ""}`}>
-      <svg className="graph" viewBox="0 0 480 330" role="img" aria-label="Agent workflow concept">
+      <svg className="graph" viewBox="0 0 480 330" role="img" aria-label={DEMO.ariaLabel}>
         {EDGES.map((d) => (
           <g key={d}><path className="edge" d={d} /><path className="flow" d={d} /></g>
         ))}
@@ -36,7 +40,7 @@ export default function AgentFlowScene({ on }) {
           </g>
         ))}
       </svg>
-      <p className="concept">Concept preview. Details coming soon.</p>
+      <p className="concept">{DEMO.concept}</p>
     </div>
   );
 }

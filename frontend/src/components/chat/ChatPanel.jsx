@@ -1,12 +1,14 @@
 "use client";
-// The chat window itself: header, messages, suggestion chips, input, note.
+// The chat window itself: header, messages, suggestion chips, input.
 // All behaviour (state, answers, positioning) lives in ChatWidget.
 import { forwardRef, useEffect, useRef, useState } from "react";
 import { ArrowUp, Minus } from "lucide-react";
 import { SITE } from "@/data/site";
+import { CHAT } from "@/data/chat";
+import { MAX_MESSAGE_CHARS } from "@/lib/chatApi";
 
 const ChatPanel = forwardRef(function ChatPanel(
-  { inputRef, state, messages, suggestions, note, onAsk, onMinimise },
+  { inputRef, state, messages, suggestions, onAsk, onMinimise },
   ref,
 ) {
   const [value, setValue] = useState("");
@@ -29,17 +31,16 @@ const ChatPanel = forwardRef(function ChatPanel(
   const className = ["chat", state === "floating" && "floating", state === "hidden" && "hidden"].filter(Boolean).join(" ");
 
   return (
-    <div className={className} ref={ref} aria-label="Ask about my work">
+    <div className={className} ref={ref} aria-label={CHAT.title}>
       <div className="chat-head">
         <div className="avatar">{SITE.initials}</div>
         <div>
-          <strong>Ask about my work</strong>
-          <small><i />Answers from my projects and resume</small>
+          <strong>{CHAT.title}</strong>
         </div>
         <button
           className="icon-btn"
           onClick={onMinimise}
-          aria-label={state === "floating" ? "Minimise chat to icon" : "Minimise chat"}
+          aria-label={state === "floating" ? CHAT.minimiseFloatingLabel : CHAT.minimiseLabel}
         >
           <Minus aria-hidden="true" />
         </button>
@@ -56,18 +57,18 @@ const ChatPanel = forwardRef(function ChatPanel(
       </div>
 
       <form className="chat-form" onSubmit={submit}>
-        <label htmlFor="chatIn" className="sr">Your question</label>
+        <label htmlFor="chatIn" className="sr">{CHAT.inputLabel}</label>
         <input
           id="chatIn"
           ref={inputRef}
           autoComplete="off"
-          placeholder="Ask about projects or availability"
+          maxLength={MAX_MESSAGE_CHARS}
+          placeholder={CHAT.placeholder}
           value={value}
           onChange={(e) => setValue(e.target.value)}
         />
-        <button aria-label="Send question"><ArrowUp aria-hidden="true" /></button>
+        <button aria-label={CHAT.sendLabel}><ArrowUp aria-hidden="true" /></button>
       </form>
-      <p className="chat-note">{note}</p>
     </div>
   );
 });
@@ -79,8 +80,9 @@ function Message({ msg }) {
   if (msg.fallback) {
     return (
       <div className="msg bot">
-        The live version answers anything about my projects and experience. For now, try a suggested
-        question or <a href="#contact" style={{ color: "var(--iris)" }}>send me a message</a>.
+        {CHAT.fallback.before}
+        <a href={CHAT.fallback.linkHref} style={{ color: "var(--iris)" }}>{CHAT.fallback.linkText}</a>
+        {CHAT.fallback.after}
       </div>
     );
   }

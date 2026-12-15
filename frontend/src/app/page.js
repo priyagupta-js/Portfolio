@@ -1,3 +1,4 @@
+import { SITE } from "@/data/site";
 // The one-page portfolio. Sections appear in the same order as the prototype.
 import Nav from "@/components/layout/Nav";
 import Hero from "@/components/hero/Hero";
@@ -15,7 +16,7 @@ import PageEffects from "@/components/effects/PageEffects";
 export default function Home() {
   return (
     <>
-      <a href="#main" className="sr">Skip to content</a>
+      <a href="#main" className="sr">{SITE.skipLink}</a>
       <Nav />
       <main id="main">
         <Hero />

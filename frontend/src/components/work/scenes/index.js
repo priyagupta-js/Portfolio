@@ -1,4 +1,4 @@
-// Map project id (data/projects.js) → animated scene component.
+// Map project id (data/content.json → work.projects) → animated scene component.
 import OrgMindScene from "./OrgMindScene";
 import OrbitScene from "./OrbitScene";
 import OceanScene from "./OceanScene";

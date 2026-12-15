@@ -1,0 +1,920 @@
+{
+  "_readme": "All text shown on the site. Edit here, then save: the dev server reloads, and the next build/deploy publishes it. Keep keys and structure as they are; only change the values. Text in [square brackets] is a placeholder still to fill. Icon names are lucide-react names (register new ones in components/ui/Icon.jsx); logo slugs are simple-icons slugs (https://simpleicons.org). File paths in site.resumeFile / site.photoFile point into public/ (the /Portfolio prefix is added automatically).",
+  "site": {
+    "name": "Priya Gupta",
+    "initials": "PG",
+    "title": "Priya Gupta — Full-Stack AI Engineer",
+    "description": "Priya Gupta turns problems into shipped products: full-stack web apps, AI agents and automation. Open to full-stack AI roles and freelance projects.",
+    "email": "gupta.priya2k30@gmail.com",
+    "github": "https://github.com/priyagupta-js",
+    "linkedin": "https://www.linkedin.com/in/priyagupta-js/",
+    "resumeFile": "/assets/resume/Priya_Gupta_Resume.pdf",
+    "photoFile": "/assets/images/priya-gupta.png",
+    "skipLink": "Skip to content"
+  },
+  "nav": {
+    "links": [
+      {
+        "href": "#work",
+        "label": "Work"
+      },
+      {
+        "href": "#experience",
+        "label": "Experience"
+      },
+      {
+        "href": "#services",
+        "label": "Services"
+      },
+      {
+        "href": "#about",
+        "label": "About"
+      },
+      {
+        "href": "#contact",
+        "label": "Contact"
+      }
+    ],
+    "_linksNote": "Blog link (phase 2): add { \"href\": \"#blog\", \"label\": \"Blog\" } before Contact when the Blog section is enabled.",
+    "resumeButton": "Resume",
+    "drawerResumeButton": "Download resume",
+    "themeToggleLabel": "Switch theme",
+    "menuLabel": "Open menu",
+    "homeLabel": ", home",
+    "mainNavLabel": "Main"
+  },
+  "hero": {
+    "status": "Open to full-stack AI roles and freelance projects",
+    "title": {
+      "plain": "I turn problems into",
+      "highlight": "shipped products."
+    },
+    "lede": "Full-stack developer in Pune, now building AI agents and automation. I take products from the first conversation to production: frontend, backend, data and deployment. For teams as an engineer, for businesses as a freelancer.",
+    "meta": [
+      {
+        "icon": "MapPin",
+        "text": "Pune, India"
+      },
+      {
+        "icon": "Briefcase",
+        "text": "Software Engineer"
+      },
+      {
+        "icon": "Globe",
+        "text": "Freelancing since 2022"
+      }
+    ],
+    "ctas": [
+      {
+        "label": "See what I've shipped",
+        "icon": "Rocket",
+        "href": "#work",
+        "variant": "primary"
+      },
+      {
+        "label": "Get in touch",
+        "icon": "Mail",
+        "href": "#contact",
+        "variant": "ghost"
+      }
+    ],
+    "shipped": {
+      "heading": "Recently shipped",
+      "text": "Products running in production or in active development.",
+      "reopenButton": "Open the chat",
+      "items": [
+        {
+          "icon": "ShieldCheck",
+          "name": "orgMind",
+          "desc": "Permission-aware document Q&A",
+          "status": "Complete",
+          "tone": "live",
+          "href": "#work"
+        },
+        {
+          "icon": "Building2",
+          "name": "Orbit ISS",
+          "desc": "Corporate website",
+          "status": "Live",
+          "tone": "live",
+          "href": "https://orbitiss.com",
+          "external": true
+        },
+        {
+          "icon": "GraduationCap",
+          "name": "OCEAN Training",
+          "desc": "Course catalogue",
+          "status": "Live",
+          "tone": "live",
+          "href": "https://ocean.orbitiss.com",
+          "external": true
+        },
+        {
+          "icon": "Workflow",
+          "name": "AgentFlow AI",
+          "desc": "AI agent workflows",
+          "status": "Building",
+          "tone": "wip",
+          "href": "#work"
+        }
+      ]
+    },
+    "audienceSwitch": {
+      "ariaLabel": "What brings you here",
+      "default": "hire",
+      "audiences": {
+        "hire": {
+          "tab": "I'm hiring",
+          "tabIcon": "Users",
+          "heading": "Hiring a full-stack AI engineer?",
+          "text": "Full-stack developer with four years of shipping client work, now a software engineer building AI agents and automation.",
+          "ctas": [
+            {
+              "kind": "resume",
+              "label": "View resume",
+              "icon": "FileText",
+              "variant": "primary"
+            },
+            {
+              "kind": "link",
+              "label": "Contact me",
+              "icon": "Mail",
+              "variant": "ghost",
+              "href": "#contact",
+              "intent": "role"
+            }
+          ]
+        },
+        "build": {
+          "tab": "I have a project",
+          "tabIcon": "Hammer",
+          "heading": "Need a web app, website or AI automation?",
+          "text": "Freelancing since 2022. Fixed quotes, weekly demos and a launch you can rely on.",
+          "ctas": [
+            {
+              "kind": "link",
+              "label": "See services",
+              "icon": "ListChecks",
+              "variant": "primary",
+              "href": "#services"
+            },
+            {
+              "kind": "link",
+              "label": "Start a project",
+              "icon": "Send",
+              "variant": "ghost",
+              "href": "#contact",
+              "intent": "project"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "chat": {
+    "title": "Ask about my work",
+    "greeting": "Hi, I'm Priya's assistant. Ask me what she's shipped, how she works, or whether she's available.",
+    "inputLabel": "Your question",
+    "placeholder": "Ask about projects or availability",
+    "sendLabel": "Send question",
+    "minimiseLabel": "Minimise chat",
+    "minimiseFloatingLabel": "Minimise chat to icon",
+    "bubbleLabel": "Open chat. Drag to move.",
+    "bubbleHint": "Ask about my work",
+    "fallback": {
+      "before": "I can't reach my assistant right now. Try a suggested question or ",
+      "linkText": "send me a message",
+      "linkHref": "#contact",
+      "after": "."
+    },
+    "qa": [
+      {
+        "q": "What have you shipped?",
+        "a": "The Orbit ISS website and its OCEAN training catalogue are live, and orgMind, a permission-aware document Q&A system, is complete. AgentFlow AI is in progress.",
+        "sources": [
+          [
+            "Shipped work",
+            "#work"
+          ]
+        ]
+      },
+      {
+        "q": "Are you open to work?",
+        "a": "Yes. I'm open to full-time Full-Stack AI Engineer roles, and I take on one or two freelance projects at a time.",
+        "sources": [
+          [
+            "Contact",
+            "#contact"
+          ]
+        ]
+      },
+      {
+        "q": "How do you deliver a project?",
+        "a": "Understand the problem, design it, build it end to end, ship it, then improve it from real use. Clients get a fixed quote and weekly demos.",
+        "sources": [
+          [
+            "Process",
+            "#how"
+          ],
+          [
+            "Services",
+            "#services"
+          ]
+        ]
+      },
+      {
+        "q": "What's your stack?",
+        "a": "Next.js, React and Tailwind on the frontend; Python with FastAPI or Node.js on the backend; MongoDB and Neo4j for data; and LLM APIs for retrieval and agents.",
+        "sources": [
+          [
+            "Tools",
+            "#skills"
+          ]
+        ]
+      }
+    ]
+  },
+  "process": {
+    "heading": "From problem to production",
+    "intro": "Every project follows the same path. I own each step, so nothing gets lost between design, code and launch.",
+    "steps": [
+      {
+        "icon": "Target",
+        "title": "Understand",
+        "text": "Who has the problem, what it costs them and what success looks like.",
+        "example": "orgMind: who may see which document?"
+      },
+      {
+        "icon": "PenTool",
+        "title": "Design",
+        "text": "Data model, architecture and screens, agreed before code.",
+        "example": "Permissions checked before retrieval"
+      },
+      {
+        "icon": "CodeXml",
+        "title": "Build",
+        "text": "Frontend, backend, AI and data, with demos along the way.",
+        "example": "FastAPI, Neo4j, Next.js"
+      },
+      {
+        "icon": "Rocket",
+        "title": "Ship",
+        "text": "Tested, deployed and handed over with docs.",
+        "example": "Orbit ISS: live for three countries"
+      },
+      {
+        "icon": "RefreshCw",
+        "title": "Improve",
+        "text": "Measure real use, fix what matters, add what's next.",
+        "example": "Audit logs show what users ask"
+      }
+    ]
+  },
+  "work": {
+    "heading": "Shipped work",
+    "intro": "The problem, what I built, and where it runs now. Scroll to step through each project.",
+    "stackLabel": "Built with",
+    "showProjectLabel": "Show",
+    "caseStudyToast": "Case study coming soon.",
+    "projects": [
+      {
+        "id": "orgmind",
+        "name": "orgMind",
+        "tags": [
+          {
+            "text": "AI system",
+            "tone": "ai"
+          },
+          {
+            "text": "Full stack",
+            "tone": ""
+          },
+          {
+            "text": "Personal project",
+            "tone": ""
+          }
+        ],
+        "story": [
+          {
+            "kind": "p",
+            "label": "Problem",
+            "text": "Company knowledge lives in PDFs. A normal chatbot over them would show restricted documents to anyone who asks."
+          },
+          {
+            "kind": "b",
+            "label": "Built",
+            "text": "Question answering that checks each person's department and role before reading a document, plus an admin portal, audit logs and signed PDF previews."
+          },
+          {
+            "kind": "s",
+            "label": "Shipped",
+            "text": "Complete end to end, with backend tests and frontend lint and build checks. Live demo coming."
+          }
+        ],
+        "stack": [
+          [
+            "fastapi",
+            "FastAPI"
+          ],
+          [
+            "mongodb",
+            "MongoDB"
+          ],
+          [
+            "neo4j",
+            "Neo4j"
+          ],
+          [
+            "cloudflare",
+            "Cloudflare R2"
+          ],
+          [
+            "nextdotjs",
+            "Next.js"
+          ],
+          [
+            "tailwindcss",
+            "Tailwind CSS"
+          ]
+        ],
+        "links": [
+          {
+            "kind": "soon",
+            "label": "Read case study",
+            "icon": "BookOpen",
+            "variant": "primary"
+          },
+          {
+            "href": "https://github.com/priyagupta-js/orgMind",
+            "label": "Code",
+            "icon": "Github",
+            "variant": "ghost"
+          }
+        ]
+      },
+      {
+        "id": "orbit",
+        "name": "Orbit ISS",
+        "tags": [
+          {
+            "text": "Freelance",
+            "tone": "free"
+          },
+          {
+            "text": "Business website",
+            "tone": ""
+          }
+        ],
+        "story": [
+          {
+            "kind": "p",
+            "label": "Problem",
+            "text": "An industrial inspection and survey company with offices in the UAE, USA and India needed one site to present its services and bring in quote requests."
+          },
+          {
+            "kind": "b",
+            "label": "Built",
+            "text": "Services, industries, education hub, resources and careers pages, with a quote request form."
+          },
+          {
+            "kind": "s",
+            "label": "Shipped",
+            "text": "Live at orbitiss.com. [Add a result: enquiries, launch date or client quote.]"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://orbitiss.com",
+            "label": "Visit orbitiss.com",
+            "icon": "ExternalLink",
+            "variant": "ghost"
+          }
+        ]
+      },
+      {
+        "id": "ocean",
+        "name": "OCEAN Training",
+        "tags": [
+          {
+            "text": "Freelance",
+            "tone": "free"
+          },
+          {
+            "text": "Training platform",
+            "tone": ""
+          }
+        ],
+        "story": [
+          {
+            "kind": "p",
+            "label": "Problem",
+            "text": "Orbit ISS's training programmes needed a catalogue where learners could find the right course and sign up."
+          },
+          {
+            "kind": "b",
+            "label": "Built",
+            "text": "Category filters, course cards with level, format and price, and learner accounts."
+          },
+          {
+            "kind": "s",
+            "label": "Shipped",
+            "text": "Live at ocean.orbitiss.com. [Add a result: courses listed or learners enrolled.]"
+          }
+        ],
+        "links": [
+          {
+            "href": "https://ocean.orbitiss.com",
+            "label": "Visit ocean.orbitiss.com",
+            "icon": "ExternalLink",
+            "variant": "ghost"
+          }
+        ]
+      },
+      {
+        "id": "agentflow",
+        "name": "AgentFlow AI",
+        "tags": [
+          {
+            "text": "AI agents",
+            "tone": "ai"
+          },
+          {
+            "text": "In progress",
+            "tone": ""
+          }
+        ],
+        "story": [
+          {
+            "kind": "p",
+            "label": "Problem",
+            "text": "[The problem AgentFlow solves, in one sentence.]"
+          },
+          {
+            "kind": "b",
+            "label": "Building",
+            "text": "[What the first version does.]"
+          },
+          {
+            "kind": "s",
+            "label": "Status",
+            "text": "In development. Follow along on GitHub."
+          }
+        ],
+        "links": [
+          {
+            "href": "https://github.com/priyagupta-js/agentflow-ai",
+            "label": "Repository",
+            "icon": "Github",
+            "variant": "ghost"
+          }
+        ]
+      }
+    ],
+    "demos": {
+      "orgmind": {
+        "user": "Riya, Engineering",
+        "role": "Role: Developer  |  Clearance: Internal",
+        "question": "What's the policy for production access?",
+        "answer": "Production access needs a ticket approved by your team lead, and sessions expire after 8 hours.",
+        "docs": [
+          {
+            "name": "Access-Policy-v3.pdf",
+            "result": "ok"
+          },
+          {
+            "name": "Eng-Onboarding.pdf",
+            "result": "ok"
+          },
+          {
+            "name": "Security-Incidents-2026.pdf",
+            "result": "no"
+          }
+        ],
+        "status": {
+          "checking": "Checking",
+          "ok": "Used",
+          "no": "Withheld"
+        }
+      },
+      "orbit": {
+        "url": "orbitiss.com",
+        "labels": [
+          "Services",
+          "Industries",
+          "Request a quote"
+        ]
+      },
+      "ocean": {
+        "url": "ocean.orbitiss.com",
+        "filters": [
+          {
+            "id": "all",
+            "label": "All courses"
+          },
+          {
+            "id": "field",
+            "label": "Field training"
+          },
+          {
+            "id": "tech",
+            "label": "Technical skills"
+          },
+          {
+            "id": "lead",
+            "label": "Leadership"
+          }
+        ],
+        "courses": [
+          {
+            "cat": "field",
+            "title": "Pipeline Installation",
+            "format": "Self-paced",
+            "gradient": "linear-gradient(135deg,#4C5BD4,#8C9BFF)"
+          },
+          {
+            "cat": "tech",
+            "title": "Module Fabrication",
+            "format": "Self-paced",
+            "gradient": "linear-gradient(135deg,#1F8A70,#5BD6A2)"
+          },
+          {
+            "cat": "field",
+            "title": "Shipyard Training",
+            "format": "Self-paced",
+            "gradient": "linear-gradient(135deg,#2B6CB0,#63B3ED)"
+          },
+          {
+            "cat": "lead",
+            "title": "Leadership",
+            "format": "Free",
+            "gradient": "linear-gradient(135deg,#B7791F,#F4B740)"
+          },
+          {
+            "cat": "lead",
+            "title": "Presentation",
+            "format": "Self-paced",
+            "gradient": "linear-gradient(135deg,#9C4221,#F6AD55)"
+          },
+          {
+            "cat": "tech",
+            "title": "Industrial Vocational",
+            "format": "Free",
+            "gradient": "linear-gradient(135deg,#2C7A7B,#81E6D9)"
+          }
+        ]
+      },
+      "agentflow": {
+        "ariaLabel": "Agent workflow concept",
+        "concept": "Concept preview. Details coming soon.",
+        "_nodesNote": "Five boxes in fixed positions, top to bottom: trigger, agent, left tool, right tool, human review. Change the text only.",
+        "nodes": [
+          {
+            "title": "Trigger",
+            "sub": "New request"
+          },
+          {
+            "title": "Agent",
+            "sub": "Plans the steps"
+          },
+          {
+            "title": "Tool",
+            "sub": "Search data"
+          },
+          {
+            "title": "Tool",
+            "sub": "Draft reply"
+          },
+          {
+            "title": "Human review",
+            "sub": "Approve and send"
+          }
+        ]
+      }
+    }
+  },
+  "experience": {
+    "heading": "Experience",
+    "intro": "Four years of building for clients, two degrees in computer applications, and now a software engineer moving into AI.",
+    "items": [
+      {
+        "type": "now",
+        "when": "2026 – Present",
+        "title": "Software Engineer",
+        "org": "[Company name]",
+        "text": "[Two lines on what you build here: the product, your area and one measurable result.]"
+      },
+      {
+        "type": "",
+        "when": "2025 – 2026",
+        "title": "Freelance Web Developer",
+        "org": "Self-employed",
+        "text": "Built and shipped the Orbit ISS corporate website and the OCEAN training catalogue. [Add other clients and outcomes.]"
+      },
+      {
+        "type": "edu",
+        "when": "2024 – 2026",
+        "title": "Master of Computer Applications (MCA)",
+        "org": "Vellore Institute of Technology (VIT)",
+        "place": "Chennai, Tamil Nadu, India"
+      },
+      {
+        "type": "",
+        "when": "2022 – 2024",
+        "title": "Freelance Web Developer",
+        "org": "Self-employed",
+        "text": "Responsive websites and web apps for small businesses, from first call to launch. [Add clients and outcomes.]"
+      },
+      {
+        "type": "edu",
+        "when": "2019 – 2022",
+        "title": "Bachelor of Computer Applications (BCA)",
+        "org": "Symbiosis Institute of Computer Studies and Research (SICSR)",
+        "place": "Pune, Maharashtra, India"
+      }
+    ],
+    "resumeButton": "Download resume",
+    "educationLabel": "Education"
+  },
+  "services": {
+    "heading": "Work with me",
+    "intro": "Freelance projects for businesses and founders. One developer from the first call to a shipped product.",
+    "items": [
+      {
+        "icon": "AppWindow",
+        "title": "Full-stack web apps",
+        "text": "Dashboards, portals and internal tools with login, roles and a real backend.",
+        "points": [
+          "Next.js, Python or Node.js",
+          "Deployed and documented"
+        ]
+      },
+      {
+        "icon": "Bot",
+        "title": "AI agents and automation",
+        "text": "Assistants that answer from your documents and agents that take repetitive work off your team.",
+        "points": [
+          "Built into tools you already use",
+          "Human review where it matters"
+        ]
+      },
+      {
+        "icon": "MonitorSmartphone",
+        "title": "Business websites",
+        "text": "Fast, responsive sites that explain what you do and bring in enquiries.",
+        "points": [
+          "Easy for your team to update",
+          "Contact and quote forms"
+        ]
+      }
+    ],
+    "cta": "Fixed quotes, weekly demos on a live link, and 30 days of fixes after launch. Taking on one or two projects at a time.",
+    "ctaButton": "Start a project"
+  },
+  "skills": {
+    "heading": "Tools I use",
+    "intro": "Full-stack foundations, with AI and automation on top.",
+    "marquee": [
+      [
+        "nextdotjs",
+        "Next.js"
+      ],
+      [
+        "react",
+        "React"
+      ],
+      [
+        "tailwindcss",
+        "Tailwind CSS"
+      ],
+      [
+        "javascript",
+        "JavaScript"
+      ],
+      [
+        "python",
+        "Python"
+      ],
+      [
+        "fastapi",
+        "FastAPI"
+      ],
+      [
+        "nodedotjs",
+        "Node.js"
+      ],
+      [
+        "express",
+        "Express"
+      ],
+      [
+        "mongodb",
+        "MongoDB"
+      ],
+      [
+        "neo4j",
+        "Neo4j"
+      ],
+      [
+        "cloudflare",
+        "Cloudflare"
+      ],
+      [
+        "git",
+        "Git"
+      ],
+      [
+        "github",
+        "GitHub"
+      ],
+      [
+        "pytest",
+        "pytest"
+      ],
+      [
+        "wordpress",
+        "WordPress"
+      ]
+    ],
+    "groups": [
+      {
+        "title": "Frontend",
+        "icon": "PanelsTopLeft",
+        "items": [
+          {
+            "logo": "nextdotjs",
+            "name": "Next.js"
+          },
+          {
+            "logo": "react",
+            "name": "React"
+          },
+          {
+            "logo": "tailwindcss",
+            "name": "Tailwind CSS"
+          },
+          {
+            "logo": "javascript",
+            "name": "JavaScript"
+          }
+        ]
+      },
+      {
+        "title": "Backend",
+        "icon": "Server",
+        "items": [
+          {
+            "logo": "python",
+            "name": "Python"
+          },
+          {
+            "logo": "fastapi",
+            "name": "FastAPI"
+          },
+          {
+            "logo": "nodedotjs",
+            "name": "Node.js"
+          },
+          {
+            "logo": "mongodb",
+            "name": "MongoDB"
+          }
+        ]
+      },
+      {
+        "title": "AI and automation",
+        "icon": "Sparkles",
+        "items": [
+          {
+            "icon": "MessageSquareText",
+            "name": "LLM APIs"
+          },
+          {
+            "icon": "SearchCheck",
+            "name": "RAG and retrieval"
+          },
+          {
+            "icon": "Workflow",
+            "name": "AI agents",
+            "badge": "Learning"
+          },
+          {
+            "logo": "neo4j",
+            "name": "Knowledge graphs"
+          }
+        ]
+      },
+      {
+        "title": "Infra and tools",
+        "icon": "Cloud",
+        "items": [
+          {
+            "logo": "cloudflare",
+            "name": "Cloudflare R2"
+          },
+          {
+            "logo": "git",
+            "name": "Git and GitHub"
+          },
+          {
+            "logo": "pytest",
+            "name": "pytest"
+          },
+          {
+            "logo": "wordpress",
+            "name": "WordPress"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "heading": "Four years of shipping, now with AI",
+    "paragraphs": [
+      "I started freelancing in 2022, right after my BCA at SICSR, building websites and web apps for small businesses. Working directly with clients taught me to ask what a project is really for before writing any code.",
+      "Alongside client work I completed my MCA at VIT Chennai. Today I'm a software engineer and full-stack developer moving into **AI agents and automation**, built into products people actually use. I still take on freelance work, because shipping end to end for a real business keeps my skills honest."
+    ],
+    "facts": [
+      {
+        "icon": "MapPin",
+        "text": "Pune, India"
+      },
+      {
+        "icon": "Languages",
+        "text": "English, Hindi"
+      },
+      {
+        "icon": "Laptop",
+        "text": "Remote or on-site"
+      }
+    ],
+    "photoAlt": "Photo of Priya Gupta"
+  },
+  "contact": {
+    "heading": "Let's ship something.",
+    "lede": "Hiring for a role or planning a project? Send a message and I'll reply within two working days.",
+    "intents": [
+      {
+        "value": "role",
+        "label": "A full-time role"
+      },
+      {
+        "value": "project",
+        "label": "A freelance project"
+      },
+      {
+        "value": "other",
+        "label": "Something else"
+      }
+    ],
+    "errors": {
+      "name": "Enter your name.",
+      "email": "Enter a valid email, like name@company.com.",
+      "message": "Write at least 20 characters so I know how to help."
+    },
+    "success": "Message sent. I'll reply within two working days.",
+    "failure": "Couldn't send right now. Please email me instead.",
+    "reach": {
+      "copyButton": "Copy",
+      "copiedToast": "Email copied",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "form": {
+      "intentLegend": "What's this about?",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "messagePlaceholder": "A few lines about the role or project",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "subjectPrefix": "Portfolio message: "
+    },
+    "notConfigured": "Form not configured: add NEXT_PUBLIC_WEB3FORMS_KEY."
+  },
+  "footer": {
+    "copyright": "© 2026",
+    "githubLabel": "GitHub",
+    "linkedinLabel": "LinkedIn",
+    "emailLabel": "Email",
+    "topLabel": "Back to top"
+  },
+  "blog": {
+    "_note": "Not shown yet (product phase 2).",
+    "heading": "Writing",
+    "intro": "Notes on building and shipping AI products.",
+    "posts": [
+      {
+        "title": "Post title",
+        "summary": "Short summary of the post."
+      },
+      {
+        "title": "Post title",
+        "summary": "Short summary of the post."
+      },
+      {
+        "title": "Post title",
+        "summary": "Short summary of the post."
+      }
+    ]
+  }
+}

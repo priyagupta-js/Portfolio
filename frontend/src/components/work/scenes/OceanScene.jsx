@@ -23,7 +23,7 @@ export default function OceanScene({ on, playing }) {
   return (
     <div className={`scene${on ? " on" : ""}`}>
       <div className="browser">
-        <div className="b-bar"><i /><i /><i /><span><Lock aria-hidden="true" />ocean.orbitiss.com</span></div>
+        <div className="b-bar"><i /><i /><i /><span><Lock aria-hidden="true" />{DEMO.url}</span></div>
         <div className="b-view">
           <div className="oc">
             <div className="oc-chips">

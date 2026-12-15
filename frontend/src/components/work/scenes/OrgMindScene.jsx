@@ -68,9 +68,9 @@ function Doc({ name, locked, status }) {
       <DocIcon aria-hidden="true" />
       <span className="nm">{name}</span>
       <span className="st">
-        {status === "checking" && <><span className="spin" />Checking</>}
-        {status === "ok" && <><Check aria-hidden="true" />Used</>}
-        {status === "no" && <><Lock aria-hidden="true" />Withheld</>}
+        {status === "checking" && <><span className="spin" />{DEMO.status.checking}</>}
+        {status === "ok" && <><Check aria-hidden="true" />{DEMO.status.ok}</>}
+        {status === "no" && <><Lock aria-hidden="true" />{DEMO.status.no}</>}
       </span>
     </div>
   );

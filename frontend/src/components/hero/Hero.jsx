@@ -1,6 +1,5 @@
 // Hero section: status pill, animated headline, intro, buttons, meta line,
 // the chat (right column) and the audience switch underneath.
-import { Mail, Rocket } from "lucide-react";
 import { HERO } from "@/data/hero";
 import Icon from "@/components/ui/Icon";
 import HeroTitle from "./HeroTitle";
@@ -16,8 +15,9 @@ export default function Hero() {
           <HeroTitle plain={HERO.title.plain} highlight={HERO.title.highlight} />
           <p className="hero-lede">{HERO.lede}</p>
           <div className="hero-cta">
-            <a href="#work" className="btn btn-primary"><Rocket aria-hidden="true" />See what I&apos;ve shipped</a>
-            <a href="#contact" className="btn btn-ghost"><Mail aria-hidden="true" />Get in touch</a>
+            {HERO.ctas.map((c) => (
+              <a key={c.label} href={c.href} className={`btn btn-${c.variant}`}><Icon name={c.icon} />{c.label}</a>
+            ))}
           </div>
           <div className="hero-meta">
             {HERO.meta.map((m) => (

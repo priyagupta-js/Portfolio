@@ -4,7 +4,7 @@
 // The prototype's search button / command menu was removed on request.
 import { useEffect, useRef, useState } from "react";
 import { Menu, Moon, Sun } from "lucide-react";
-import { NAV_LINKS, SITE } from "@/data/site";
+import { NAV, NAV_LINKS, SITE } from "@/data/site";
 import { ResumeLink } from "@/components/ui/Buttons";
 import useScrollFrame from "@/hooks/useScrollFrame";
 
@@ -47,11 +47,11 @@ export default function Nav() {
     <>
       <header className={`nav${scrolled ? " scrolled" : ""}`}>
         <div className="wrap nav-inner">
-          <a href="#top" className="brand" aria-label={`${SITE.name}, home`}>
+          <a href="#top" className="brand" aria-label={`${SITE.name}${NAV.homeLabel}`}>
             <span className="mono">{SITE.initials}</span>
             <span>{SITE.name}</span>
           </a>
-          <nav aria-label="Main">
+          <nav aria-label={NAV.mainNavLabel}>
             <ul className="nav-links">
               {NAV_LINKS.map((l) => (
                 <li key={l.href}>
@@ -61,14 +61,14 @@ export default function Nav() {
             </ul>
           </nav>
           <div className="nav-actions">
-            <button className="icon-btn" onClick={toggleTheme} aria-label="Switch theme">
+            <button className="icon-btn" onClick={toggleTheme} aria-label={NAV.themeToggleLabel}>
               <ThemeIcon aria-hidden="true" />
             </button>
-            <ResumeLink>Resume</ResumeLink>
+            <ResumeLink>{NAV.resumeButton}</ResumeLink>
             <button
               className="icon-btn menu-btn"
               onClick={() => setMenuOpen((o) => !o)}
-              aria-label="Open menu"
+              aria-label={NAV.menuLabel}
               aria-expanded={menuOpen}
             >
               <Menu aria-hidden="true" />
@@ -85,7 +85,7 @@ export default function Nav() {
         ))}
         <div style={{ marginTop: 18 }}>
           <ResumeLink style={{ font: "600 15px var(--font-body)", border: 0, display: "inline-flex" }}>
-            Download resume
+            {NAV.drawerResumeButton}
           </ResumeLink>
         </div>
       </div>

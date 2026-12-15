@@ -26,7 +26,7 @@ export default function Services() {
         </div>
         <div className="svc-cta rv">
           <p>{SERVICES.cta}</p>
-          <IntentLink intent="project" className="btn btn-primary"><Send aria-hidden="true" />Start a project</IntentLink>
+          <IntentLink intent="project" className="btn btn-primary"><Send aria-hidden="true" />{SERVICES.ctaButton}</IntentLink>
         </div>
       </div>
     </section>

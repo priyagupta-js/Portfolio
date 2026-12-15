@@ -61,7 +61,7 @@ export default function Showcase() {
                   <button
                     key={p.id}
                     className={active === p.id ? "on" : undefined}
-                    aria-label={`Show ${p.name}`}
+                    aria-label={`${WORK.showProjectLabel} ${p.name}`}
                     onClick={() => chapterRefs.current[p.id].scrollIntoView({ block: "center" })}
                   />
                 ))}

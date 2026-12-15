@@ -1,6 +1,7 @@
 "use client";
 // Small link helpers shared by several sections.
 import { SITE } from "@/data/site";
+import { WORK } from "@/data/projects";
 import { useUI } from "@/components/providers/UIProvider";
 import Icon from "@/components/ui/Icon";
 
@@ -36,7 +37,7 @@ export function CtaButton({ cta }) {
   if (cta.kind === "resume") return <ResumeLink className={className} icon={cta.icon}>{cta.label}</ResumeLink>;
   if (cta.kind === "soon") {
     return (
-      <a href="#" className={className} onClick={(e) => { e.preventDefault(); toast("Case study coming soon."); }}>
+      <a href="#" className={className} onClick={(e) => { e.preventDefault(); toast(WORK.caseStudyToast); }}>
         {content}
       </a>
     );

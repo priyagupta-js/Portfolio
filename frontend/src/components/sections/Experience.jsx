@@ -24,14 +24,14 @@ export default function Experience() {
         <div className="exp-aside rv">
           <div className="sec-head" style={{ margin: 0 }}><h2>{EXPERIENCE.heading}</h2></div>
           <p>{EXPERIENCE.intro}</p>
-          <ResumeLink className="btn btn-ghost" icon="Download" style={{ marginTop: 24 }}>Download resume</ResumeLink>
+          <ResumeLink className="btn btn-ghost" icon="Download" style={{ marginTop: 24 }}>{EXPERIENCE.resumeButton}</ResumeLink>
         </div>
         <ol className="timeline" ref={listRef}>
           {EXPERIENCE.items.map((item, i) => (
             <li key={item.when + item.title} className={[item.type, lit[i] && "lit"].filter(Boolean).join(" ") || undefined}>
               <span className="when">
                 {item.when}
-                {item.type === "edu" && <> <em>Education</em></>}
+                {item.type === "edu" && <> <em>{EXPERIENCE.educationLabel}</em></>}
               </span>
               <h3>{item.title}</h3>
               <span className="org">{item.org}</span>

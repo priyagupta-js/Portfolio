@@ -4,6 +4,7 @@ import { forwardRef } from "react";
 import { CircleAlert, Hammer, Rocket } from "lucide-react";
 import SimpleIcon from "@/components/ui/SimpleIcon";
 import { CtaButton } from "@/components/ui/Buttons";
+import { WORK } from "@/data/projects";
 
 const STORY_ICON = { p: CircleAlert, b: Hammer, s: Rocket };
 
@@ -30,7 +31,7 @@ const Chapter = forwardRef(function Chapter({ project, active, mini }, ref) {
       </div>
 
       {project.stack && (
-        <div className="stack" aria-label="Built with">
+        <div className="stack" aria-label={WORK.stackLabel}>
           {project.stack.map(([slug, title]) => <SimpleIcon key={slug} slug={slug} title={title} />)}
         </div>
       )}

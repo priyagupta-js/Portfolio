@@ -16,7 +16,7 @@ export default function About() {
           {/* Plain <img>: the site is a static export, and next/image would not
               add the /Portfolio base path to this public file. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={SITE.photoUrl} alt={`Photo of ${SITE.name}`} width={800} height={1000} />
+          <img src={SITE.photoUrl} alt={ABOUT.photoAlt} width={800} height={1000} />
         </div>
         <div className="about-text rv">
           <h2>{ABOUT.heading}</h2>

@@ -23,7 +23,7 @@ export default function Contact() {
 
   const copyEmail = async () => {
     try { await navigator.clipboard.writeText(SITE.email); } catch {}
-    toast("Email copied");
+    toast(CONTACT.reach.copiedToast);
   };
 
   const onSubmit = async (e) => {
@@ -36,7 +36,7 @@ export default function Contact() {
     if (bad.length) { refs[bad[0]].current.focus(); return; }
 
     const key = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
-    if (!key) { toast("Form not configured: add NEXT_PUBLIC_WEB3FORMS_KEY."); return; }
+    if (!key) { toast(CONTACT.notConfigured); return; }
 
     const intentLabel = CONTACT.intents.find((i) => i.value === contactIntent)?.label;
     setSending(true);
@@ -46,7 +46,7 @@ export default function Contact() {
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: key,
-          subject: `Portfolio message: ${intentLabel}`,
+          subject: `${CONTACT.form.subjectPrefix}${intentLabel}`,
           from_name: fields.name,
           name: fields.name,
           email: fields.email,
@@ -78,20 +78,20 @@ export default function Contact() {
             <div className="reach">
               <button type="button" onClick={copyEmail}>
                 <Mail aria-hidden="true" />{SITE.email}
-                <span className="end"><Copy aria-hidden="true" />Copy</span>
+                <span className="end"><Copy aria-hidden="true" />{CONTACT.reach.copyButton}</span>
               </button>
               <a href={SITE.linkedin} target="_blank" rel="noopener">
-                <Linkedin aria-hidden="true" />LinkedIn<span className="end"><ExternalLink aria-hidden="true" /></span>
+                <Linkedin aria-hidden="true" />{CONTACT.reach.linkedin}<span className="end"><ExternalLink aria-hidden="true" /></span>
               </a>
               <a href={SITE.github} target="_blank" rel="noopener">
-                <Github aria-hidden="true" />GitHub<span className="end"><ExternalLink aria-hidden="true" /></span>
+                <Github aria-hidden="true" />{CONTACT.reach.github}<span className="end"><ExternalLink aria-hidden="true" /></span>
               </a>
             </div>
           </div>
 
           <form className="cf" onSubmit={onSubmit} noValidate>
             <fieldset style={{ border: 0, padding: 0, margin: 0 }} className="field">
-              <legend style={{ marginBottom: 7 }}>What&apos;s this about?</legend>
+              <legend style={{ marginBottom: 7 }}>{CONTACT.form.intentLegend}</legend>
               <div className="intent">
                 {CONTACT.intents.map((it, i) => (
                   <Fragment key={it.value}>
@@ -108,28 +108,28 @@ export default function Contact() {
 
             <div className="two">
               <div className={field("name")}>
-                <label htmlFor="fn">Name</label>
+                <label htmlFor="fn">{CONTACT.form.name}</label>
                 <input id="fn" name="name" autoComplete="name" ref={refs.name}
                   value={fields.name} onChange={update} aria-invalid={!!invalid.name} />
                 <span className="err">{CONTACT.errors.name}</span>
               </div>
               <div className={field("email")}>
-                <label htmlFor="fe">Email</label>
+                <label htmlFor="fe">{CONTACT.form.email}</label>
                 <input id="fe" name="email" type="email" autoComplete="email" ref={refs.email}
                   value={fields.email} onChange={update} aria-invalid={!!invalid.email} />
                 <span className="err">{CONTACT.errors.email}</span>
               </div>
             </div>
             <div className={field("message")}>
-              <label htmlFor="fm">Message</label>
-              <textarea id="fm" name="message" rows={5} placeholder="A few lines about the role or project" ref={refs.message}
+              <label htmlFor="fm">{CONTACT.form.message}</label>
+              <textarea id="fm" name="message" rows={5} placeholder={CONTACT.form.messagePlaceholder} ref={refs.message}
                 value={fields.message} onChange={update} aria-invalid={!!invalid.message} />
               <span className="err">{CONTACT.errors.message}</span>
             </div>
             <input type="text" name="website" tabIndex={-1} autoComplete="off" className="sr" aria-hidden="true"
               value={fields.website} onChange={update} />
             <button className="btn btn-primary" style={{ justifySelf: "start" }} disabled={sending}>
-              <Send aria-hidden="true" /><span>{sending ? "Sending…" : "Send message"}</span>
+              <Send aria-hidden="true" /><span>{sending ? CONTACT.form.sending : CONTACT.form.submit}</span>
             </button>
           </form>
         </div>
